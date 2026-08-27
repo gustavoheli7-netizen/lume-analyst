@@ -1,0 +1,222 @@
+{
+  "gerado_em": "2026-08-27T01:11:31.307Z",
+  "core_path": "demo-data",
+  "totais": {
+    "skus": 600,
+    "skus_com_cadastro": 600,
+    "skus_com_venda": 587,
+    "skus_sem_venda": 13,
+    "receita_total_historica": 505770187.01,
+    "qtd_total_vendida": 58834,
+    "n_lojas": 6,
+    "n_grupos": 20,
+    "n_grupos_venda": 8,
+    "n_classificacoes": 10,
+    "anos": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "receita_por_ano": {
+    "2019": 14662889.91,
+    "2020": 37353023.8,
+    "2021": 41701770.95,
+    "2022": 61757160.62,
+    "2023": 76100592.06,
+    "2024": 92607044.19,
+    "2025": 88444426.17,
+    "2026": 93143279.31
+  },
+  "top_lojas": [
+    {
+      "codigo": "206",
+      "nome": "Loja Litoral",
+      "qtd": 23376,
+      "receita_estimada": 198547536.9,
+      "skus": 361
+    },
+    {
+      "codigo": "205",
+      "nome": "Loja Oeste",
+      "qtd": 13647,
+      "receita_estimada": 122181369.78,
+      "skus": 405
+    },
+    {
+      "codigo": "204",
+      "nome": "Loja Leste",
+      "qtd": 6181,
+      "receita_estimada": 51338202.13,
+      "skus": 402
+    },
+    {
+      "codigo": "201",
+      "nome": "Loja Centro",
+      "qtd": 5346,
+      "receita_estimada": 46916124.62,
+      "skus": 380
+    },
+    {
+      "codigo": "203",
+      "nome": "Loja Sul",
+      "qtd": 5002,
+      "receita_estimada": 44022847.59,
+      "skus": 388
+    },
+    {
+      "codigo": "202",
+      "nome": "Loja Norte",
+      "qtd": 5282,
+      "receita_estimada": 42764106,
+      "skus": 389
+    }
+  ],
+  "top_grupos": [
+    {
+      "grupo": "17",
+      "descricao_grupo": "ESTOJO",
+      "qtd": 4503,
+      "receita": 39665744.25,
+      "skus": 48
+    },
+    {
+      "grupo": "10",
+      "descricao_grupo": "RELOGIO MASCULINO",
+      "qtd": 2931,
+      "receita": 31490131.73,
+      "skus": 30
+    },
+    {
+      "grupo": "12",
+      "descricao_grupo": "PULSEIRA DE RELOGIO",
+      "qtd": 3359,
+      "receita": 31046202.07,
+      "skus": 29
+    },
+    {
+      "grupo": "18",
+      "descricao_grupo": "CERTIFICADO",
+      "qtd": 3315,
+      "receita": 30380307.34,
+      "skus": 34
+    },
+    {
+      "grupo": "06",
+      "descricao_grupo": "PULSEIRA",
+      "qtd": 3582,
+      "receita": 30341102.12,
+      "skus": 33
+    },
+    {
+      "grupo": "01",
+      "descricao_grupo": "ANEL",
+      "qtd": 3377,
+      "receita": 29259377.6,
+      "skus": 34
+    },
+    {
+      "grupo": "20",
+      "descricao_grupo": "INSUMO DE ACABAMENTO",
+      "qtd": 3351,
+      "receita": 28538113.97,
+      "skus": 27
+    },
+    {
+      "grupo": "19",
+      "descricao_grupo": "INSUMO DE MONTAGEM",
+      "qtd": 2941,
+      "receita": 28410141.04,
+      "skus": 33
+    },
+    {
+      "grupo": "14",
+      "descricao_grupo": "PEROLA AVULSA",
+      "qtd": 3499,
+      "receita": 26350137.18,
+      "skus": 38
+    },
+    {
+      "grupo": "05",
+      "descricao_grupo": "PINGENTE",
+      "qtd": 2443,
+      "receita": 25647446.4,
+      "skus": 25
+    },
+    {
+      "grupo": "16",
+      "descricao_grupo": "FIO DE OURO",
+      "qtd": 3127,
+      "receita": 24980572.98,
+      "skus": 36
+    },
+    {
+      "grupo": "03",
+      "descricao_grupo": "BRINCO",
+      "qtd": 2851,
+      "receita": 23968490.4,
+      "skus": 27
+    },
+    {
+      "grupo": "11",
+      "descricao_grupo": "RELOGIO FEMININO",
+      "qtd": 3220,
+      "receita": 22568577.52,
+      "skus": 29
+    },
+    {
+      "grupo": "08",
+      "descricao_grupo": "BROCHE",
+      "qtd": 2653,
+      "receita": 21772198.11,
+      "skus": 28
+    },
+    {
+      "grupo": "15",
+      "descricao_grupo": "LINGOTE",
+      "qtd": 2728,
+      "receita": 21472539.3,
+      "skus": 30
+    },
+    {
+      "grupo": "04",
+      "descricao_grupo": "COLAR",
+      "qtd": 2208,
+      "receita": 19895090.47,
+      "skus": 24
+    },
+    {
+      "grupo": "09",
+      "descricao_grupo": "BERLOQUE",
+      "qtd": 2218,
+      "receita": 18959571.43,
+      "skus": 25
+    },
+    {
+      "grupo": "02",
+      "descricao_grupo": "ALIANCA",
+      "qtd": 1902,
+      "receita": 18074702.16,
+      "skus": 20
+    },
+    {
+      "grupo": "07",
+      "descricao_grupo": "CORRENTE",
+      "qtd": 2577,
+      "receita": 17923053.37,
+      "skus": 24
+    },
+    {
+      "grupo": "13",
+      "descricao_grupo": "GEMA AVULSA",
+      "qtd": 2049,
+      "receita": 15026687.57,
+      "skus": 26
+    }
+  ]
+}

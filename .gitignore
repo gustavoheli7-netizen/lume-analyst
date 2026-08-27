@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.local
+dist/
+.next/
+*.log
+*.tsbuildinfo
+.claude/
+
+# Pasta de trabalho temporária (nunca versionar)
+_ptmp/
+
+# Config de provedor de IA salva em runtime (pode conter chave) — nunca versionar
+data/provider-config.json
+
+# Credencial de login (hash da senha + segredo do token) — nunca versionar,
+# gere a sua com "npm run setup-auth" (ver README)
+data/auth-config.json
+
+# data/skus.json, data/reference.json, data/aggregates.json e data/imported/
+# contêm o dataset de DEMONSTRAÇÃO (100% sintético) e são versionados de
+# propósito, para o projeto funcionar out-of-the-box para quem clonar.

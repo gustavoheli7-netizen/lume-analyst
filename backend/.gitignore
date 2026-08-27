@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+*.log
+
+# Credenciais/segredos (o data/ real fica na raiz e já é ignorado pelo .gitignore
+# raiz; reforço aqui caso o git seja inicializado a partir de backend/).
+data/auth-config.json
+data/provider-config.json
+../data/auth-config.json
+../data/provider-config.json
+
+# Pasta de trabalho temporária
+../_ptmp/

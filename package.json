@@ -1,0 +1,14 @@
+{
+  "name": "lume-analyst-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lume Analyst App — assistente analítico de estoque/vendas de demonstração sobre o Lume Core (dataset 100% sintético)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install && npm --prefix backend run generate:demo-data",
+    "build:index": "npm --prefix backend run build:index",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend run start",
+    "start:frontend": "npm --prefix frontend run start"
+  }
+}

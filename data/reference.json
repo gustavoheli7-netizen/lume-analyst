@@ -1,0 +1,230 @@
+{
+  "lojas": [
+    {
+      "codigo": "201",
+      "nome": "Loja Centro"
+    },
+    {
+      "codigo": "202",
+      "nome": "Loja Norte"
+    },
+    {
+      "codigo": "203",
+      "nome": "Loja Sul"
+    },
+    {
+      "codigo": "204",
+      "nome": "Loja Leste"
+    },
+    {
+      "codigo": "205",
+      "nome": "Loja Oeste"
+    },
+    {
+      "codigo": "206",
+      "nome": "Loja Litoral"
+    }
+  ],
+  "grupos": [
+    {
+      "codigo": "01",
+      "descricao_grupo": "ANEL"
+    },
+    {
+      "codigo": "02",
+      "descricao_grupo": "ALIANCA"
+    },
+    {
+      "codigo": "03",
+      "descricao_grupo": "BRINCO"
+    },
+    {
+      "codigo": "04",
+      "descricao_grupo": "COLAR"
+    },
+    {
+      "codigo": "05",
+      "descricao_grupo": "PINGENTE"
+    },
+    {
+      "codigo": "06",
+      "descricao_grupo": "PULSEIRA"
+    },
+    {
+      "codigo": "07",
+      "descricao_grupo": "CORRENTE"
+    },
+    {
+      "codigo": "08",
+      "descricao_grupo": "BROCHE"
+    },
+    {
+      "codigo": "09",
+      "descricao_grupo": "BERLOQUE"
+    },
+    {
+      "codigo": "10",
+      "descricao_grupo": "RELOGIO MASCULINO"
+    },
+    {
+      "codigo": "11",
+      "descricao_grupo": "RELOGIO FEMININO"
+    },
+    {
+      "codigo": "12",
+      "descricao_grupo": "PULSEIRA DE RELOGIO"
+    },
+    {
+      "codigo": "13",
+      "descricao_grupo": "GEMA AVULSA"
+    },
+    {
+      "codigo": "14",
+      "descricao_grupo": "PEROLA AVULSA"
+    },
+    {
+      "codigo": "15",
+      "descricao_grupo": "LINGOTE"
+    },
+    {
+      "codigo": "16",
+      "descricao_grupo": "FIO DE OURO"
+    },
+    {
+      "codigo": "17",
+      "descricao_grupo": "ESTOJO"
+    },
+    {
+      "codigo": "18",
+      "descricao_grupo": "CERTIFICADO"
+    },
+    {
+      "codigo": "19",
+      "descricao_grupo": "INSUMO DE MONTAGEM"
+    },
+    {
+      "codigo": "20",
+      "descricao_grupo": "INSUMO DE ACABAMENTO"
+    }
+  ],
+  "categorias": [
+    {
+      "nome": "JOIAS",
+      "cgrupo": "JOI"
+    },
+    {
+      "nome": "RELOGIOS",
+      "cgrupo": "REL"
+    },
+    {
+      "nome": "GEMAS",
+      "cgrupo": "GEM"
+    },
+    {
+      "nome": "METAIS",
+      "cgrupo": "MET"
+    },
+    {
+      "nome": "ACESSORIOS",
+      "cgrupo": "ACS"
+    },
+    {
+      "nome": "INSUMOS",
+      "cgrupo": "INS"
+    }
+  ],
+  "classificacoes": [
+    {
+      "nome": "TEXTURIZADO",
+      "total_skus": 57
+    },
+    {
+      "nome": "CONTEMPORANEO",
+      "total_skus": 61
+    },
+    {
+      "nome": "FE GERAL",
+      "total_skus": 62
+    },
+    {
+      "nome": "SOLITARIO",
+      "total_skus": 78
+    },
+    {
+      "nome": "LISO",
+      "total_skus": 55
+    },
+    {
+      "nome": "PEDRAS COLORIDAS",
+      "total_skus": 53
+    },
+    {
+      "nome": "SIMBOLISMO",
+      "total_skus": 59
+    },
+    {
+      "nome": "PEROLAS",
+      "total_skus": 50
+    },
+    {
+      "nome": "CLASSICO",
+      "total_skus": 54
+    },
+    {
+      "nome": "CRAVACAO PAVE",
+      "total_skus": 71
+    }
+  ],
+  "grupos_venda": [
+    {
+      "nome": "Linha Essential",
+      "subtipo": "linha",
+      "total_skus": 82
+    },
+    {
+      "nome": "Linha Prestige",
+      "subtipo": "linha",
+      "total_skus": 78
+    },
+    {
+      "nome": "Linha Clássica",
+      "subtipo": "linha",
+      "total_skus": 77
+    },
+    {
+      "nome": "Grupo Padrão",
+      "subtipo": "linha",
+      "total_skus": 68
+    },
+    {
+      "nome": "Campanha Natal",
+      "subtipo": "campanha",
+      "total_skus": 80
+    },
+    {
+      "nome": "Campanha Dia das Mães",
+      "subtipo": "campanha",
+      "total_skus": 88
+    },
+    {
+      "nome": "Coleção Verão",
+      "subtipo": "campanha",
+      "total_skus": 57
+    },
+    {
+      "nome": "Coleção Noivas",
+      "subtipo": "campanha",
+      "total_skus": 70
+    }
+  ],
+  "anos": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}

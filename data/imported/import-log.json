@@ -1,0 +1,22 @@
+[
+  {
+    "versao": "stock-20260101120000",
+    "tipo": "estoque",
+    "arquivo": "estoque_demo.xlsx",
+    "importado_em": "2026-01-01T12:00:00.000Z",
+    "total_linhas": 1212,
+    "skus_distintos": 407,
+    "qtd_total": 5559,
+    "skus_nao_encontrados": 0,
+    "lojas": [
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206"
+    ],
+    "status": "ok",
+    "avisos": []
+  }
+]
