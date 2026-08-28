@@ -90,8 +90,8 @@ export default function ImportarPage() {
   return (
     <div className="mx-auto max-w-4xl">
       <SectionTitle
-        title="Importar dados do Capta"
-        subtitle="Suba o XLSX/CSV exportado do Capta. Somente leitura — o Core nunca é alterado e cada importação fica versionada."
+        title="Importar estoque atual"
+        subtitle="Suba o XLSX/CSV exportado do seu ERP/PDV. Somente leitura — o Core nunca é alterado e cada importação fica versionada."
       />
 
       {/* Estoque atual (status) */}

@@ -69,7 +69,37 @@ Nenhuma credencial real está presente neste repositório. As chaves de IA ficam
 
 ## Screenshots
 
-_(adicionar screenshots do dashboard, do chat e da tela de comparativos)_
+> Interface real rodando localmente com o dataset de demonstração. **Todos os números são sintéticos** (600 SKUs, 6 lojas fictícias, 2019–2026).
+
+### Dashboard
+
+Totais da rede, receita por ano e ranking de lojas e de grupos de produto — tudo servido pelo Query Engine, sem banco de dados.
+
+![Dashboard do Lume Analyst](docs/images/dashboard.png)
+
+### Chat analítico (tool-calling)
+
+O agente é obrigado a chamar as ferramentas do Query Engine antes de responder (aqui, `melhor_loja_para_peca`, `estoque_atual_peca` e `comparar_grupo_entre_lojas`). Sem chave de IA configurada, o chat continua respondendo em **modo local determinístico**, direto do Query Engine.
+
+![Chat analítico com tool-calling](docs/images/chat.png)
+
+### Comparativos entre anos
+
+Grupos de produto que mais cresceram e mais caíram entre dois anos, com variação percentual. A aba "Grupo entre lojas" faz o mesmo cruzamento por unidade.
+
+![Comparativo de grupos entre anos](docs/images/comparativos.png)
+
+### Ficha de peça (SKU)
+
+Custo, preço, giro, ano de maior venda, estoque atual e tendência (inclui detecção de "vendia e parou / retomou"), com vendas por ano.
+
+![Ficha completa de um SKU](docs/images/sku.png)
+
+### Operações
+
+Sugestões de remanejamento, risco de ruptura, dead stock e reposição por loja — cruzando o estoque atual importado com o histórico de vendas, cada linha com nível de confiança e motivo.
+
+![Sugestões operacionais](docs/images/operacoes.png)
 
 ## Como executar
 
