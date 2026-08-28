@@ -1,4 +1,4 @@
-// Importador manual de ESTOQUE ATUAL a partir de XLSX/CSV exportado do Capta.
+// Importador manual de ESTOQUE ATUAL a partir de XLSX/CSV exportado do ERP/PDV.
 // Somente leitura sobre o Core: nada aqui toca data/skus.json nem o Core. O
 // resultado é gravado em data/imported/ (snapshot ativo + versões + log).
 //

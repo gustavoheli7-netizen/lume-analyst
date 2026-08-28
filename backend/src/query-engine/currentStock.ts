@@ -1,6 +1,6 @@
 // Estoque atual importado — camada SEPARADA do índice gerado do Core.
 // Regra: o Core é somente leitura e NÃO contém estoque atual. O estoque vem de
-// um arquivo XLSX/CSV exportado do Capta e importado manualmente; vive em
+// um arquivo XLSX/CSV exportado do ERP/PDV e importado manualmente; vive em
 // data/imported/current-stock.json (nunca misturado com data/skus.json, que é
 // regenerado pelo build-index). Aqui só LEMOS esse snapshot e cruzamos por SKU.
 
