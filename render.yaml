@@ -1,0 +1,55 @@
+# Render Blueprint para o Lume Analyst (demo pública).
+# Sobe 2 serviços web: a API (Express) e o front (Next.js).
+#
+# Como usar: https://render.com  ->  New  ->  Blueprint  ->  aponte para este repo.
+# Depois do 1º deploy, copie a URL pública da API e cole em NEXT_PUBLIC_API_URL
+# do serviço web, e faça "Clear build cache & deploy" no front (ver DEPLOY.md).
+#
+# Nada aqui contém segredo. O dataset em data/ é 100% sintético.
+# NÃO TESTADO EM DEPLOY REAL — ponto de partida; ajuste planos/regiões conforme sua conta.
+
+services:
+  # ---------------------------------------------------------------- API (Express)
+  - type: web
+    name: lume-analyst-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && node scripts/setup-auth-ci.mjs
+    startCommand: node --import tsx src/index.ts
+    healthCheckPath: /api/health
+    envVars:
+      # Render injeta PORT automaticamente; o server já lê process.env.PORT.
+      - key: NODE_VERSION
+        value: "20"
+      # Login da demo. Deixe em branco para a API subir SEM auth (dados são
+      # somente leitura e sintéticos). Se preencher, mostre as credenciais no README.
+      - key: LUME_DEMO_USER
+        sync: false
+      - key: LUME_DEMO_PASS
+        sync: false
+      # Opcional: habilita respostas do agente em linguagem natural (custo seu).
+      # Sem isso, o chat funciona em modo local determinístico.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-5
+      - key: DEFAULT_PROVIDER
+        value: anthropic
+
+  # ------------------------------------------------------------- Front (Next.js)
+  - type: web
+    name: lume-analyst-web
+    runtime: node
+    plan: free
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # Cole aqui a URL pública HTTPS da API (ex.: https://lume-analyst-api.onrender.com)
+      # depois que ela subir. O cliente chama a API direto; o backend já tem CORS aberto.
+      # É lida em BUILD time (NEXT_PUBLIC_*) — refaça o deploy do front após definir.
+      - key: NEXT_PUBLIC_API_URL
+        sync: false
